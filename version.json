@@ -1,0 +1,10 @@
+{
+  "app_id": "com.jerry.rewind",
+  "version_name": "0.2.7",
+  "version_code": 18,
+  "published_at": "2026-12-23T05:38:06Z",
+  "apk_link": "https://mega.co.nz/#!rmJhxLSI!ajAZWBDhRRnNqJFBQTUc8iHCaMQXVHJ30EDMYQZ7sxs",
+  "apk_sha256": "eeca6a0bfb675e8d78592fcfc480c393b1e107ec819d5524f46fd91a7c90be7f",
+  "changelog": "REWIND 0.2.7\n- Actualizaciones: manifiesto firmado en GitHub y APK en MEGA.\n- Descarga con progreso y verificación de SHA-256 y certificado.",
+  "signature": "WncZRBsr+cfFw31FjxJHPBEsDdHImABDnswZ8maWEYcaioReMeDNVNkkbkbYESY/CNhNJKhJO7yV+vKd6HSV3KYkPJb2ieUHxbrX4/OOo/437gh2RGWx3w70I1kw2opfoKcQQsfpwV8tm3xXAl7t0ilyeGGLOp/xo29UWWzKlTf5S9Sy4wu4xsEO9Lozlf93b5sl4qcjCGLo/kV2zen12y1qeMzJ9//iaQZL48hRErgkFKlgbJM/hwEkRU4iz4w42Cw7Nu2rwtQ1/De2O3t4owNdpky+21r+ZaMBTdg4AKhdIJXIDP6tTnyeoypFv7Lj4/Xo3xTVLGrV1Q3qzSKuqPNEAics9FEKr6rpl+Fw8NmooPkj1+F3jt26UA5XRrRjcdb/xdsZpPX1DrwL+dMnktFUt4NJwIqFApqRbPh/4e7n13g0aHinvWCKoZgw2aSHvGyucuQKwr5T0vlwPEMKJrEvE3xwrgn92ocTMlqfQkeQmRItHcLda53JE7ZSyPJQ"
+}
