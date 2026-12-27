@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.2.8",
-  "version_code": 19,
-  "published_at": "2026-12-23T05:47:51Z",
-  "apk_link": "https://mega.co.nz/#!DuhTjIxK!SoEeT2xwgmlW8Ib6x1I_lxcbyMpgTKOmYV7XJYP11AU",
-  "apk_sha256": "5b05acb1435be1cc106020cb2380aaa2131a9d3514775e51ab86abb63066a126",
-  "changelog": "REWIND 0.2.8\n- Visualizador Walkman conectado al audio del reproductor.\n- Audios de WhatsApp y VERA_ separados en «Audios».",
-  "signature": "WypWxDEfNUmehKao/vrvcZCeq0oBOHImgl5P8+rvnr6iOP4j4ZN3uY8xFJh2HQJOOaTif/Y5jdNPSbBYoHyRu9kX+GDs/h7i1t+NpO28QaB+0xLxr7cAcQVfms69NTWWkNU9J8QoGdKW3EzZGCM8RJQdAJzbnKqgmHgEmqrJWERElrER6Dbvw2NaFT9urHItFsRW0nny82257NguyEyxUJxBRPTGAO5cDm//OfnJ3RuhKjzvWgce4nBHmggZbpZTd3O8eWT3H7QxPQBO3Hqmds5AbIPuvnCxBSl78RUlX6w2JbTyItiy5ebkvU0xIADwF69TakOYiBjYRhHhJQf+YqgQ4DMiyaa9KfnCdLSYEpi9hsJg2xmP3tBRm9MlEq+Hj7srDfVh1kSzRnivCIgJkB7MyrBzKPz3NACqCtQu7F+npTeg+baxniaGXqtawdzSzVbCX/SSHs6R6Feb45hEhQlc4Avi0p32bEjSOyyeLgT8oZL+PTg2+G7EoeFTqaFI"
+  "version_name": "0.2.9",
+  "version_code": 20,
+  "published_at": "2026-12-27T18:17:19Z",
+  "apk_link": "https://mega.co.nz/#!TughmC7I!dgnrWU7V4kNlZWfu_td4dVzMhiEVhRQJD6hRFb3IHjQ",
+  "apk_sha256": "d60a533064e54a03a9dd51f950b112582071ebe8d06d3d3cef501b8b062df917",
+  "changelog": "REWIND 0.2.9\n- Importación de listas exportadas de Spotify desde CSV, ZIP o JSON.\n- Las listas importadas se guardan separadas de las listas locales existentes.\n- Se conservan filas incompletas y se informan posibles duplicados sin eliminar canciones.\n- Se incorpora un comparador inicial por ISRC, título, artista y duración para la siguiente fase de búsqueda.\n- Se conserva el reproductor, el servicio de reproducción, el visualizador Walkman y el actualizador de la versión 0.2.8.",
+  "signature": "ol1VcA+q/d3IkSdvBp5NIpj0fIynBGhgouBRoctI6RBo/4DKpO4cUBJi4ckQBy4CKtjgX0IX+fKmGwGOnczMyNKp2y1or1qmDr0GHoKuTQmWD+A79cAlt5ZGt4yY3ZZFLdUNvqwoRyfqcB0l1eJ6UMD//SBjem4OpUBgcdgDvI12I7yU6AZeDU008BP7hU9dGUDe4HCqrCQptrOowD8lBp77ZrxEyRhyl8YGT3jF6VR4qyaYMgBlbATHwgxDuQi5I1t8/9sJ1qAttkxg770W6WIXWzmnJ4yPwSHGx9YA86KT2EmzQy32D2r52dF0A9Byffc6qp96vi6QXscH5gKeD34jsZGAiKyOGzh8WXpUT/Xhgu/4PlEtw3Q12LzZnMKrjA2f+QFN6rIOzbVCWUQGUqnwz6VrJSOLn9WcVkyxdezwk7naPy/bdw5INDAmEXmoOjOq1qa6gBMnZd3boGcozfRjzdQ8iwjUV07lYy4wLq1VwDy0pfw0deAOgKakoFro"
 }
