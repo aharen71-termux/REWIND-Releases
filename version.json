@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.1",
-  "version_code": 22,
-  "published_at": "2026-12-27T19:13:50Z",
-  "apk_link": "https://mega.co.nz/#!uuRwiKaJ!c7xVNAugLcUl-ohEXUDvtmoV3K8aI18rWMx32hKOTCk",
-  "apk_sha256": "a044766862d07353de9cf1d2bbd3a2ea89d4c4eed98983f6f34ccd54a688249d",
-  "changelog": "REWIND 0.3.1\n\n- Búsqueda musical conectada a Audius e Internet Archive desde las listas importadas de Spotify.\n- Coincidencias exactas y fuertes se seleccionan automáticamente cuando no hay alternativas cercanas.\n- Resultados dudosos se presentan para selección manual.\n- Resultados y selección se guardan localmente para reanudar la revisión sin repetir búsquedas completas.\n- Se mantiene la colección Spotify separada de la biblioteca local.\n- El comparador conserva correctamente texto japonés y coreano durante la normalización.\n- Esta fase busca y clasifica; no activa descargas todavía.",
-  "signature": "MTkzM5BPsKmwmgfAMrGnbuq2SNEw3+/enuZs81/1lk7dsuaxTBmRskQ0qW84DmS14Yed83YAJXnu8oP02i+a7YqXfdI5U6JRamkEylgIWYidLET3cykWVhEHBwZ9cRSpYXpz66R6qV0iDQX/wXbYNMKCUgKgwDpI+ffmC2vrtXTNWl3DJGtJjzjXjf2YEN5XEvU6Mu08yF3WDhfflbSGb1RsY46u/xIF/oYh7t75nYQrh4BcLAVaeY3ff1SwbZNaiDyoyEa95SO2h/CnPVO5o+7XWpRNvEYIB+OCgwQbDu9/b8REB3JSIgnk4SVSbwBbCFDkPTQlD1pOibV44j5l4bho0Tzmc5BTNFXa3FOnDC1rr4X5NJMlvALiViac3kJU4lMeyBqyKlyNj0SixF8Kv0dneRxoRpP7hGgRSSNR3jGFypMdNThxhJP7iYipqSzK+YayEFM82WEK6BsiU3enyvtY2ixPEmZzhA2tXiDkH1S5sJNyI6h+tSNWzBFskBp0"
+  "version_name": "0.3.2",
+  "version_code": 23,
+  "published_at": "2026-12-27T22:22:45Z",
+  "apk_link": "https://mega.co.nz/#!6rZgxb5K!DRlSJxZYN7uoCDVO8dZOjz64--JKVZXPtme9tu2e1ag",
+  "apk_sha256": "5617d6f563a661e7441bca2fb551a178a7e1b59c63e6261627599c5d76ed6e12",
+  "changelog": "REWIND 0.3.2\n\n- Amplía la búsqueda de Audius con hasta cuatro variantes: título + artista, título, artista + título y título sin sufijos entre paréntesis/corchetes.\n- Deduplica resultados de Audius por ID antes de compararlos.\n- Amplía Internet Archive a búsquedas por título y por título + creador.\n- Examina hasta ocho registros de Internet Archive, con solicitudes de metadatos limitadas.\n- Conserva la selección automática únicamente cuando el comparador considera la coincidencia fuerte y no hay alternativas cercanas.\n- Mantiene la selección manual para coincidencias dudosas y conserva los estados para reanudar.\n- No añade descarga desde YouTube ni Deezer: sus APIs y condiciones no autorizan extraer/guardar audio de catálogo protegido.\n- Esta entrega mejora cobertura de búsqueda en las fuentes integradas; no garantiza encontrar toda la colección ni añade todavía la cola de descargas.",
+  "signature": "U2lnPL6m1lKetSRSwNrByCl3hOS7PwopE2sKdbg85cyxYDNe5nUmozHTeW0LuH8Uh2q7ikH3mpT53OUOaioQKaAuGP0A6tPm2QM0x7SB+kT+GQG/COH1UDYEUKBnkALWn7VvGaNgC/ZCTIyRB7N9lnUSg1An/yLubFdIN6zOOuQw4whtWvTbHz4Hge6II3rIg6lC05++OgVIcQRArkpALXhsXOFDVg1bRDq6p7nY7De0SGkiR2dblWJhLrHVJ5+j8hNg6g/RSqjvkVBqHqbpugTTgLv4izPmHtsXhCErhlxAwga1+VUdjXy+nwlNMhYjaoLYcXCj1UJZalweodUTyMAmM+fmXmaJImD27vp4AJ6uQjey0z3psMGdk8DP6lF6zxig/WbZhB0xtRloq0SjJkfzDO/Bxf3VLvRvlQop4kZXrg3VIaTNvjNaXs7bak3a40RUpfQFxVAZwN94620c5x7c1WaLUkiUp/AcUF7SKDqabc3vuQ+qdMm7J4bfFi82"
 }
