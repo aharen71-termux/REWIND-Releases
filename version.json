@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.0",
-  "version_code": 21,
-  "published_at": "2026-12-27T18:38:17Z",
-  "apk_link": "https://mega.co.nz/#!yyx3yQ5A!OvNpqRyOEKlSrWQbZZABmRAUkJQi2kWkTJcl-wHafyg",
-  "apk_sha256": "b76456fb70fc9f46cdef437b97e2492ca8d76f06fc030ce3b0428c92b0c15f76",
-  "changelog": "REWIND 0.3.0\n- Se agrega una Colección Spotify para consultar las listas y canciones importadas.\n- Se incorpora búsqueda local dentro de listas importadas y eliminación individual de listas.\n- Reimportar el mismo archivo/lista con contenido idéntico no crea duplicados; si cambió, conserva la versión anterior y añade una copia separada.\n- Se rediseña Ajustes por categorías y todas sus filas navegan a una pantalla correspondiente.\n- Se agrega pantalla de ecualizador vinculada al audio session de Android cuando el dispositivo lo permite.\n- Se agregan pantallas de administración de biblioteca y estadísticas de recursos offline.\n- Se conservan el reproductor, servicio Media3, visualizador Walkman y actualizador de la versión 0.2.8.\n- La búsqueda musical externa, descargas de audio y obtención automática de carátulas/letras siguen en la siguiente fase; no se presentan como funciones disponibles.",
-  "signature": "TIQwot2GyxuFYGfZ4uwoO8Ts+d21y3KTfP/okskgCUBuLB7oE8cFSHNmWueESAxQt1ZAluBgnnl/a9FrqlsrYKGj4JDMpfJNzxvR44l4ADRjYFD1oHlZcgj/5qHr2BSiqu87rfA+WJDTncwFMOn348LrtT1mP9hnFuT7fIMa3iBIhYit4ipBVf1t0EXmYdQy23Ivg9hhF8HlhfDIhSUztRoyoBv/qmkvRbEulK/N3Xd6ciBdWTIiEO8Laf7I+g/t/jbqNE9OwmecV+lTJaHn3rdVRcemtxnB7KISXEtk98xaUy3WiFeAZuQRGABs0GALQMqjgqH1y2f/XC4Z+xq3Y5bEXzrpOTCpBQLxouMej9E8OQl2Hgf69rdjcQ/x4XLLPF0WQtINclCapy+EAtax2tbGwGxXQzqH+5b1e4aS1MTq6/i2ZhjpeUl298TARc0HtD9Hz/zF3PIFff1e8MgTqlGGmtcjOr9DiMCnpkNoPilqKGXQ0IZF64VY7+yz1V33"
+  "version_name": "0.3.1",
+  "version_code": 22,
+  "published_at": "2026-12-27T19:13:50Z",
+  "apk_link": "https://mega.co.nz/#!uuRwiKaJ!c7xVNAugLcUl-ohEXUDvtmoV3K8aI18rWMx32hKOTCk",
+  "apk_sha256": "a044766862d07353de9cf1d2bbd3a2ea89d4c4eed98983f6f34ccd54a688249d",
+  "changelog": "REWIND 0.3.1\n\n- Búsqueda musical conectada a Audius e Internet Archive desde las listas importadas de Spotify.\n- Coincidencias exactas y fuertes se seleccionan automáticamente cuando no hay alternativas cercanas.\n- Resultados dudosos se presentan para selección manual.\n- Resultados y selección se guardan localmente para reanudar la revisión sin repetir búsquedas completas.\n- Se mantiene la colección Spotify separada de la biblioteca local.\n- El comparador conserva correctamente texto japonés y coreano durante la normalización.\n- Esta fase busca y clasifica; no activa descargas todavía.",
+  "signature": "MTkzM5BPsKmwmgfAMrGnbuq2SNEw3+/enuZs81/1lk7dsuaxTBmRskQ0qW84DmS14Yed83YAJXnu8oP02i+a7YqXfdI5U6JRamkEylgIWYidLET3cykWVhEHBwZ9cRSpYXpz66R6qV0iDQX/wXbYNMKCUgKgwDpI+ffmC2vrtXTNWl3DJGtJjzjXjf2YEN5XEvU6Mu08yF3WDhfflbSGb1RsY46u/xIF/oYh7t75nYQrh4BcLAVaeY3ff1SwbZNaiDyoyEa95SO2h/CnPVO5o+7XWpRNvEYIB+OCgwQbDu9/b8REB3JSIgnk4SVSbwBbCFDkPTQlD1pOibV44j5l4bho0Tzmc5BTNFXa3FOnDC1rr4X5NJMlvALiViac3kJU4lMeyBqyKlyNj0SixF8Kv0dneRxoRpP7hGgRSSNR3jGFypMdNThxhJP7iYipqSzK+YayEFM82WEK6BsiU3enyvtY2ixPEmZzhA2tXiDkH1S5sJNyI6h+tSNWzBFskBp0"
 }
