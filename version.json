@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.2.9",
-  "version_code": 20,
-  "published_at": "2026-12-27T18:17:19Z",
-  "apk_link": "https://mega.co.nz/#!TughmC7I!dgnrWU7V4kNlZWfu_td4dVzMhiEVhRQJD6hRFb3IHjQ",
-  "apk_sha256": "d60a533064e54a03a9dd51f950b112582071ebe8d06d3d3cef501b8b062df917",
-  "changelog": "REWIND 0.2.9\n- Importación de listas exportadas de Spotify desde CSV, ZIP o JSON.\n- Las listas importadas se guardan separadas de las listas locales existentes.\n- Se conservan filas incompletas y se informan posibles duplicados sin eliminar canciones.\n- Se incorpora un comparador inicial por ISRC, título, artista y duración para la siguiente fase de búsqueda.\n- Se conserva el reproductor, el servicio de reproducción, el visualizador Walkman y el actualizador de la versión 0.2.8.",
-  "signature": "ol1VcA+q/d3IkSdvBp5NIpj0fIynBGhgouBRoctI6RBo/4DKpO4cUBJi4ckQBy4CKtjgX0IX+fKmGwGOnczMyNKp2y1or1qmDr0GHoKuTQmWD+A79cAlt5ZGt4yY3ZZFLdUNvqwoRyfqcB0l1eJ6UMD//SBjem4OpUBgcdgDvI12I7yU6AZeDU008BP7hU9dGUDe4HCqrCQptrOowD8lBp77ZrxEyRhyl8YGT3jF6VR4qyaYMgBlbATHwgxDuQi5I1t8/9sJ1qAttkxg770W6WIXWzmnJ4yPwSHGx9YA86KT2EmzQy32D2r52dF0A9Byffc6qp96vi6QXscH5gKeD34jsZGAiKyOGzh8WXpUT/Xhgu/4PlEtw3Q12LzZnMKrjA2f+QFN6rIOzbVCWUQGUqnwz6VrJSOLn9WcVkyxdezwk7naPy/bdw5INDAmEXmoOjOq1qa6gBMnZd3boGcozfRjzdQ8iwjUV07lYy4wLq1VwDy0pfw0deAOgKakoFro"
+  "version_name": "0.3.0",
+  "version_code": 21,
+  "published_at": "2026-12-27T18:38:17Z",
+  "apk_link": "https://mega.co.nz/#!yyx3yQ5A!OvNpqRyOEKlSrWQbZZABmRAUkJQi2kWkTJcl-wHafyg",
+  "apk_sha256": "b76456fb70fc9f46cdef437b97e2492ca8d76f06fc030ce3b0428c92b0c15f76",
+  "changelog": "REWIND 0.3.0\n- Se agrega una Colección Spotify para consultar las listas y canciones importadas.\n- Se incorpora búsqueda local dentro de listas importadas y eliminación individual de listas.\n- Reimportar el mismo archivo/lista con contenido idéntico no crea duplicados; si cambió, conserva la versión anterior y añade una copia separada.\n- Se rediseña Ajustes por categorías y todas sus filas navegan a una pantalla correspondiente.\n- Se agrega pantalla de ecualizador vinculada al audio session de Android cuando el dispositivo lo permite.\n- Se agregan pantallas de administración de biblioteca y estadísticas de recursos offline.\n- Se conservan el reproductor, servicio Media3, visualizador Walkman y actualizador de la versión 0.2.8.\n- La búsqueda musical externa, descargas de audio y obtención automática de carátulas/letras siguen en la siguiente fase; no se presentan como funciones disponibles.",
+  "signature": "TIQwot2GyxuFYGfZ4uwoO8Ts+d21y3KTfP/okskgCUBuLB7oE8cFSHNmWueESAxQt1ZAluBgnnl/a9FrqlsrYKGj4JDMpfJNzxvR44l4ADRjYFD1oHlZcgj/5qHr2BSiqu87rfA+WJDTncwFMOn348LrtT1mP9hnFuT7fIMa3iBIhYit4ipBVf1t0EXmYdQy23Ivg9hhF8HlhfDIhSUztRoyoBv/qmkvRbEulK/N3Xd6ciBdWTIiEO8Laf7I+g/t/jbqNE9OwmecV+lTJaHn3rdVRcemtxnB7KISXEtk98xaUy3WiFeAZuQRGABs0GALQMqjgqH1y2f/XC4Z+xq3Y5bEXzrpOTCpBQLxouMej9E8OQl2Hgf69rdjcQ/x4XLLPF0WQtINclCapy+EAtax2tbGwGxXQzqH+5b1e4aS1MTq6/i2ZhjpeUl298TARc0HtD9Hz/zF3PIFff1e8MgTqlGGmtcjOr9DiMCnpkNoPilqKGXQ0IZF64VY7+yz1V33"
 }
