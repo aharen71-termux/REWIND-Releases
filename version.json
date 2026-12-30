@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.19",
-  "version_code": 40,
-  "published_at": "2026-12-30T23:01:44Z",
-  "apk_link": "https://mega.co.nz/#!zyAXEIpC!eoG5bFkBLdptVTZy1il_3ASoOHNPfTB1FAWcD_fWFAY",
-  "apk_sha256": "43656761bb4c39f92271f86cb31d999093aab1046463bade9f8bfb7003dfdec3",
-  "changelog": "REWIND 0.3.19\n- El buscador de Inicio ahora busca solo en tus canciones. Los resultados aparecen mientras escribes, por título, artista o álbum.\n- Se quitó YouTube del buscador, junto con el aviso de la clave. Si habías guardado una, se borra del teléfono.\n- El buscador ya no usa internet.",
-  "signature": "jGxKcMUK6m1C+oo3sAwSpDC3wYsnLb46UlycdoWtf0bfB3OSNKbXCMgnbNdj6XUB9ihy300/tEkI+wLxCuCJuZwEwNNIeLMvFXaKECSSJlU+Fg92suMpIr+SEt4H4lYQByL8fv1sAaCFYUKjO1guFcDwfwFmLaeIseJczGeNanbxucMEc37pJJK5ymMqK+gWcrkG+7Cy3M8S4q9WF3SKlgjbu6WK3dxnwGJ+5tuhdHoJ+7GKEjHWwNFHLUskfa7oEEEtCuLl3SkW0pmt5dSZgvcXQMHQmocqlLDo10nunj+Dt8S3RvEwaTvSouUHwXwUWs97bw4qN1HufHmu1XUoudu0RwG/+xkUA+tnnmUrtmzoJsx4cLm4YHUFKKfLYMuaPVwN5sf2qvw08KDVe9OxahleR8oDYx/CYfjlbqDnWcGi22DLFy28NT+J7OrwyJlw9QoGG98TXoT3mcxm+hMIR9N1wXGQIm1TdT1ZVN7Cbmng52luVbR/RZ+WNFaPwh9D"
+  "version_name": "0.3.20",
+  "version_code": 41,
+  "published_at": "2026-12-30T23:12:39Z",
+  "apk_link": "https://mega.co.nz/#!ymJ2GYRQ!ZMd_ABtpe8jIt369WATItBgXC9lKuMrP59f38F6CXqY",
+  "apk_sha256": "40d265fa60e1174fc071cf8e0b73ad643fa02e471e66221478f37c07db3ce2aa",
+  "changelog": "REWIND 0.3.20\n- Se quitó todo lo relacionado con Spotify: importar listas, Colección Spotify, Listas importadas, y sus botones de Spotify y YouTube.\n- También se quitó la búsqueda y descarga en catálogos de internet que dependía de esas listas.\n- REWIND solo usa internet para buscar actualizaciones.\n- Tus canciones, favoritos, listas propias, historial y ajustes no cambian.\n- Las canciones que REWIND ya había descargado siguen en Descargas. Esa pestaña aparece solo si tienes alguna.\n- Se retiraron dos permisos que ya no hacen falta: notificaciones y sincronización de datos.",
+  "signature": "QS0N+aSeo62Hs57EjRFxeeWwknOctKu7CwBJB8NZTVwlKhIgXcyrvPmWvKjdb705WcBQbBZYpxVsxhyOxeEXtOcO2v7qbBaKzrqTMNiUV9hm+Bu8dtxmnq5ZKQcnihZU8BRpcuJo90dVJlynekI3p02A5Z4GeprpTmTVB6qYLr5dO96sOht72GhpaFFQvT7mxuhVDyWzfIdMAl6duVsDLEYbhkOLQMUiCjkyOTNjyI6F8hxeZe9ctSNVqWfokiadRMTzTpNsfa479MjC2ykQYEzY+zA4w7hj8xWTNZpevQNeBhCpGYOIZ7e+jDlxetkRtSFCVBYNU8zC0j4qBj8AK6d6ttPHKX5l5gT69MjUHWLtIUZPCGV/8S34HtwBnbO2Vi0W2gGHftQ0kY9OdU4qJiKwR06q1KtedWk7LQZExgHsvYBaOv/mlcxIWB2+j/F7//gbnIQl6YuoGywmVzhz2FlUhpUqMY/b34EzDSTgk95zSRy5uJBQqG4OSfWAgDaw"
 }
