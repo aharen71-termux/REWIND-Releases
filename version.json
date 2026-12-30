@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.16",
-  "version_code": 37,
-  "published_at": "2026-12-30T18:40:50Z",
-  "apk_link": "https://mega.co.nz/#!r6QW3AoR!GznNjRwjM26SS4cQvcU_fngD2sck821psp8Pc_ERzX0",
-  "apk_sha256": "27c46b7904c83effbbbe20d636e4b239f47b2af72abe9ac2258cd15c814b6c9c",
-  "changelog": "REWIND 0.3.16\n- Buscar y descargar se muestran como dos pasos distintos, con su propio avance. Antes la búsqueda parecía una descarga.\n- Un solo botón busca y descarga: lo seguro y con permiso se guarda en cuanto aparece y se puede reproducir al terminar.\n- Pausar todo y Continuar, para búsqueda y descargas. Al continuar no repite lo ya buscado y retoma los archivos parciales.\n- Las canciones encontradas en línea suenan al tocarlas, dentro de tu lista y en tu orden.\n- Escuchar en Spotify: cada canción sin archivo se puede abrir directamente en Spotify.\n- Cada canción explica su estado: Guardada, En línea, Elige una, Sin buscar o No encontrada.\n- Búsqueda más rápida: omite resultados que no se pueden escuchar ni guardar.\n- Mis listas ya no muestra 0 mientras carga.\n- Las nuevas versiones también se publican en GitHub Releases.",
-  "signature": "dvqOTmZZYYPug5Q1NaCCGgwOy3125fftDoLUL+EAyV5erRsdqPQ9D7IBYJOh3sEal4tVZYZU3bNFQHN11QKlnI4I6uwBap6pLT9Y3CSSetK5XGYLbaY1Wc0qTkdzsfhpk0uNsPD2m50/fJx4wZmgcJlvmxWSg4wU69q7h6oEHOeDBsJCsgjrGu60NBt87edP5jvoQdYCrTkpPqc30+9OAZEGQCJBZgPVA0Zuhoe7kYxZRCCn8vTCYqo/ut2QtpmjuGhMlzmNPWMbDfdErnLXjTceUCJaaJkHV0E9lxlFqmyKNxilaCQ73Dj/QkIztGYDnzw9ecTi6w/d/Kn9ov2rXaYdguUB5/Ci+nJVVpTHJ9WLetiFHDPvEltT1DIdnfu4V2Kv8ghPEMGLARl5ylVIXrJFFkY/6fMukD0G/wrbeG/H92gqEdPgALRl27w5OoYs5k1Xh4rPAI2PsANG+qeXPl+YrhUbGf2fMu1XaGYXipzqHkN5HRF7nzILnx/HzdCk"
+  "version_name": "0.3.17",
+  "version_code": 38,
+  "published_at": "2026-12-30T20:16:08Z",
+  "apk_link": "https://mega.co.nz/#!fqZykKQI!b2uhFmE6Re8fJp9JnFGVOkBISM0-aSKNDqVOUrC-Suo",
+  "apk_sha256": "210a31bdc8efa13ccc2e1b92d3ced47a12204a252785a6a69cb836ffdf0afcf1",
+  "changelog": "REWIND 0.3.17\n- Nuevo color principal: naranja, como el reproductor del W580. También hay blanco, negro y el morado de siempre. Se cambia en Inicio o en Ajustes.\n- Nuevo Inicio: sigue donde te quedaste, lo último que sonó, favoritas, agregadas hace poco y álbumes, con sus carátulas. Todo con la música de tu teléfono.\n- Nuevo reproductor Walkman: números grandes de pista y tiempo, barra gruesa, ondas y mando redondo. El de carátula grande sigue disponible en Ajustes.\n- Al abrir REWIND, la última canción queda lista en el punto donde se quedó.\n- Bajos reforzados en dos niveles.\n- El ecualizador ahora actúa en toda la app y con la pantalla apagada. Antes se apagaba al salir de su pantalla.\n- Agitar el teléfono pasa a la siguiente canción. Se puede apagar, o permitir también con la pantalla apagada.\n- El visualizador coloca cada barra en su frecuencia correcta.\n- Al terminar la cola, reproducir vuelve a empezar.\n- Las listas de Spotify siguen guardadas, en Listas importadas.",
+  "signature": "TYtGgbbm6swvR5AwSJKtWbTLZSBwY9llOEGB+A+Hb2W4axPRMrrA/Ik8o502vK8kmPpomkl4SsOe+m4Xxbktz++jIHBklN1hrbUU0KbloXcZiyghIQO3VQ2CgIuLWLF4aNjxl8TUiPNSXaa+m9tk/QkYTkD/TDo6znoSYUnIg4KeAXTtlpqQBjMReQDhgEK1TtHJ06yynO7+El9USgfLh9IC1ecHfcawpFGVnk1BJ2ZcZ2mEZSQFqhiBT83RaKDU2AlGUm9cfy/baC/JpAuSOiyfz0ogjmvq/gPQ1j2fq1KGCWwLsIMpHLPBashCAMzPAGDL8pgwtk4y8tP5QSaIeXiyZtA8GqI3WOQeky0xeJtNFC8DYePn9I62YxQy1BUGcjZ0/kybWEY6fTEF440R62GmuDIyswiUpHExlgksMeT0QniSjZewAYqrosz3F/ENGnypEauLOBi58kOcmSFAzhSoBewREzu/SefrogMzQRVMWHZf5fDhuPb5gSR4idLb"
 }
