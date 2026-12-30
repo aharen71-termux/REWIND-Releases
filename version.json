@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.20",
-  "version_code": 41,
-  "published_at": "2026-12-30T23:12:39Z",
-  "apk_link": "https://mega.co.nz/#!ymJ2GYRQ!ZMd_ABtpe8jIt369WATItBgXC9lKuMrP59f38F6CXqY",
-  "apk_sha256": "40d265fa60e1174fc071cf8e0b73ad643fa02e471e66221478f37c07db3ce2aa",
-  "changelog": "REWIND 0.3.20\n- Se quitó todo lo relacionado con Spotify: importar listas, Colección Spotify, Listas importadas, y sus botones de Spotify y YouTube.\n- También se quitó la búsqueda y descarga en catálogos de internet que dependía de esas listas.\n- REWIND solo usa internet para buscar actualizaciones.\n- Tus canciones, favoritos, listas propias, historial y ajustes no cambian.\n- Las canciones que REWIND ya había descargado siguen en Descargas. Esa pestaña aparece solo si tienes alguna.\n- Se retiraron dos permisos que ya no hacen falta: notificaciones y sincronización de datos.",
-  "signature": "QS0N+aSeo62Hs57EjRFxeeWwknOctKu7CwBJB8NZTVwlKhIgXcyrvPmWvKjdb705WcBQbBZYpxVsxhyOxeEXtOcO2v7qbBaKzrqTMNiUV9hm+Bu8dtxmnq5ZKQcnihZU8BRpcuJo90dVJlynekI3p02A5Z4GeprpTmTVB6qYLr5dO96sOht72GhpaFFQvT7mxuhVDyWzfIdMAl6duVsDLEYbhkOLQMUiCjkyOTNjyI6F8hxeZe9ctSNVqWfokiadRMTzTpNsfa479MjC2ykQYEzY+zA4w7hj8xWTNZpevQNeBhCpGYOIZ7e+jDlxetkRtSFCVBYNU8zC0j4qBj8AK6d6ttPHKX5l5gT69MjUHWLtIUZPCGV/8S34HtwBnbO2Vi0W2gGHftQ0kY9OdU4qJiKwR06q1KtedWk7LQZExgHsvYBaOv/mlcxIWB2+j/F7//gbnIQl6YuoGywmVzhz2FlUhpUqMY/b34EzDSTgk95zSRy5uJBQqG4OSfWAgDaw"
+  "version_name": "0.3.21",
+  "version_code": 42,
+  "published_at": "2026-12-30T23:36:10Z",
+  "apk_link": "https://mega.co.nz/#!L34i3R6A!F_cHrEFQuVW3NZWNIQx9hFCaqtESSeCt-yqVVUYrexs",
+  "apk_sha256": "dd4e453799f075e443feff75c809ced0671e97958edf853c60aac39df73ca445",
+  "changelog": "REWIND 0.3.21\n- Letras: toca «Letra» en el reproductor. Avanzan con la canción y puedes tocar una línea para saltar a ella.\n- Se leen del propio archivo o se buscan en LRCLIB. También puedes buscar otra, abrir un .lrc o pegarla.\n- Romaji para japonés (con kanji) y coreano, junto a la letra original.\n- Portadas: si una canción no tiene, se busca sola. También puedes elegir una imagen tuya o una de internet.\n- Transición entre canciones: el final de una se mezcla con el inicio de la siguiente. De 3 a 12 segundos, en Ajustes.\n- Apagado automático: 15, 30, 45 o 60 minutos, o al terminar la canción.\n- Menú en cada canción: reproducir a continuación, agregar a la cola o a una lista, y cambiar portada.\n- Listas: cambiar nombre, borrar y quitar canciones. Conservan el orden en que agregaste cada una.\n- Las letras y portadas quedan guardadas para usarlas sin conexión. No se modifican tus archivos de música.\n- Se puede apagar la búsqueda en internet en Ajustes > Letras y portadas. Solo se envían título y artista.",
+  "signature": "LcivYJLVd+MNX96q7/ObNCr7LdZQ/XntMzw8xfdFkZyaAnQ+u4BxigPRWC8mTA/S8Tgxr/ZJ4MP92SqZE0kpLnbC9D8cbQPB8x8KCHRb9nPohVEculYLMgRThj/G3Wx6uIUIn7NC4Wtd7nWDOgIeVI/LupQwTfilat9aeCdKMSXK/DZTu3BK27OGI9jrdyr7L+I/oAsXfLIQUPPj7AfCjQm0YEWH3+wyabMjqFXCRE4fkotQ1DQVFw94iLcJM96UqDP97xIDgVgV9xIxu6+0A4FAM0dNITZz+Ris7j3F8zDS3RCxFqC53RqfX3twZAOnno1otJCOJclRCl4FR7nQW8qM1c0hxYmmW9hUr2WW1XuFoBW9mP/neKbVYv+3upPoY/vYZdhHTQlxcIfHGMx9wdtvt0KFmZ4ElgDawWM0FRv7SAg523bGmd4A6nBa1o+XwZffdrRlNcuSDAOqvYefwRU1+Geb78BcJ6AN/tSOSwfJtovVxeGWkVNlLjBKMeCz"
 }
