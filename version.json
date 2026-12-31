@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.26",
-  "version_code": 47,
-  "published_at": "2026-12-31T05:08:52Z",
-  "apk_link": "https://mega.co.nz/#!2v5GQKpY!CRSJN0F6DPF6T0Xi2gE5v0_pScN6WCg8IkPa8sQLi24",
-  "apk_sha256": "34a704a0116edcb4fe31b9385c318e9a79e7b920efc0b650f25a1411dc952e74",
-  "changelog": "REWIND 0.3.26\n- Nueva imagen del creador en «Acerca de», más grande.\n- Apoyar REWIND: en «Acerca de» hay un botón para quien quiera ayudar a seguir mejorándola. Es voluntario; todas las funciones siguen siendo gratis.\n- Edición Colaborador: tres colores exclusivos (Transparente, Dorado y Azul metálico) para la app y el widget.",
-  "signature": "zSxtltpuIeokBIqjH7NKNlr9kR+v7bZRvZxgkgbDGLRaF0HFfW6RV+/BXtKdyXNJSDflSE9GMBvl8CWXRtOGR4zBueV0wGlNXXbwDDbitRGqN1/decvsnI1B8VdH8g3gIsBsMVfLpfxwI7bihqM/VzUD5tufdZBpNsZht3bnTJ0ZGXACtkI9dEqx+/51O6hPGcitLlrvgXYFz31InKqE2xEktLlUjW08C3MJNx96jtCF1bGb+5i9M/ATdJjRtsWBye4H5fcwfdW22wvuwqiW8/q6UlZqqyHJlBGYRoTjx4p235nDgdmB5s9JnmZ2Xp9Omja0DeK65FGi7gbeBI78n12ywRSzfug/BseCiaejMyxH99lKyyDsyXAqNxiJBd+0mDiVn8SZAYQkt5UdW693ZR68LCwc5otqlb06x2AkB58ZaSJiA7T3SWVAw69Q5Sd4qUmtlrYO3l8dwrbMfqEW0FUcy1py7YvkMstTapDsawq6osoSHd+RXCOuV2gZ8qiQ"
+  "version_name": "0.3.28",
+  "version_code": 49,
+  "published_at": "2026-12-31T05:36:26Z",
+  "apk_link": "https://mega.co.nz/#!mnRkhZCD!Db3hmSvz3jiz0PL2oRmgRhEomKoIZDsOqdBueLcRro0",
+  "apk_sha256": "8bf6c8c71d6a907e14de802a5ea7e079cc285943b31e199719dda7f1e1ac567e",
+  "changelog": "REWIND 0.3.28\n- Personas que apoyan REWIND: una ventana con sus nombres que pueden ver todos. Se abre sola cuando hay nombres nuevos, como mucho una vez por semana.\n- Mensaje de agradecimiento para quienes apoyan, al activar su código. Desde ahí se puede estrenar un color.\n- Los colores de la Edición Colaborador se ven con un candado en Apariencia; al tocarlos aparece una muestra.",
+  "signature": "CfjWbEL/n96Pni79FUQZL89XQbA2cQKha1akF7keKZiUTVPHpSrzfn2eGnzTquPr5HFwC3XcGnnZLuKV9mA/r7Xcuq4HoqMzSGJprqieQepWPDadPekzYzaz+PCdn5iAryHtQPw2op6AzNLgdGh88TP6jzaBQf5fD3v6ECA2NMVy4JwsL730JbWfbINbM2eqvfs8JXrbGTpX4ieM/puiSXqt7sGQ56yRQyUXj2epqoNyT1q+WR8xptbBRR+/PTsQ0OhyzA0UFztfMkz7+tEXi3vQT4e7eyuJLFWzcxEaWw8gOqwb85/I94qLquA/GN+211d6AGhmAhS1DoleQ1RexdQ8OhmwobcPAa8BcHboWF0ubNo2DnvPKeOqqMfzz4ion4gyDXYAho3wnsxV2/GOibXNW3mJ6ybMxlaSTuJuvIAouQ748HQTMPXugom2BGT6gEFZhKmudbifCN0RhewJBHDHJ6e46JWZxKYk28JqrJ9uEeuy+VJmGIY+AqXDtEla"
 }
