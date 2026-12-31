@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.23",
-  "version_code": 44,
-  "published_at": "2026-12-31T00:16:45Z",
-  "apk_link": "https://mega.co.nz/#!um40GART!WCt3rxwZJo3j-UUk7s9IDBr5LThXEV2Xhv2h3fXTX58",
-  "apk_sha256": "92cc8d0f286dae951f1c79ffe285649c5dc6e7adb0d809734fa51f0c6ce90056",
-  "changelog": "REWIND 0.3.23\n- Volumen parejo: baja las canciones que suenan más fuerte que las demás, también durante la transición. Se apaga en Ajustes.\n- Editar datos: corrige título, artista y álbum desde el menú de la canción o desde «Portada». Tu archivo no se modifica.\n- Portadas: cada canción usa la suya. Las canciones sin álbum de una misma carpeta ya no comparten la portada de otra.\n- Notificación y pantalla de bloqueo: la portada cambia siempre con la canción. Si no tiene, aparece un disco.\n- Letra: botones «Cerrar letra» e «Inicio» siempre a la vista.\n- Letra: si la mueves con el dedo, vuelve sola a la línea que suena a los 3 segundos, o al instante con un botón.\n- Letra: avisa cuando no trae tiempos y te deja buscar otra que sí avance.\n- Transición: ya se aplica también entre canciones sin álbum de una misma carpeta.",
-  "signature": "B4ouYVUNOu3VkaRFjKbFVtLRqLzk+qAHoUsY5c5S3/rRxfCZcK8qvNg0L5dXHJjFDo1Hp4cCgUqyC2/1I/NbzJRIm3N3twHbsdKwzIiWB9bflzCN5tl8ZykktAbcKS+WYA25hfbfCeNLgqc8hAeWvWJ2XsJ8tx9Vw5WsnCmpBEtCFRJebuxZ2xIqYOAtUtAg856sOgbXP6OKsil4FXVKkQ8jw8i5pyqy5dYfNsrMlXdD2NETmPdBuuIRFAxf5ib9Xba7+/3E1XVMYQiw9P2xojGpHBfqCjb7abl8L9qGLMNKXgQdjfO9bl0QiStRkZDRzI6N5rJpaMtxj4Q0yUMFcVzqlAxsbEn0B+U0sPdbNlOtwb9XbG3BtBaQ9Ycj6j3BMoZFMC6FMFtg5/Z8673Rqh5x9KJzgmY1Ezp6Lqh6/JOVucWEkCZcFLW4FZGhx7sySF2m3K+6lvTidul2tVmABg7ABteyJtA/w7ZYW3UYeiNMl4J5bZkQyB3ZXa+10Qqy"
+  "version_name": "0.3.24",
+  "version_code": 45,
+  "published_at": "2026-12-31T00:48:21Z",
+  "apk_link": "https://mega.co.nz/#!ungijAhT!KQJeaEemI0_NHKeQb0m1DkiDFURy3q-ql0zdKl825vg",
+  "apk_sha256": "7ec44a8260e6ac4024935a9ee40e669082f6f07758cdc7c6ddf6796d4daf65ab",
+  "changelog": "REWIND 0.3.24\n- Portadas automáticas: REWIND busca y pone las que faltan sin que toques nada. Un fallo de conexión ya no detiene la búsqueda, y sigue aunque minimices la app.\n- «Portada» ya no carga muchas opciones: si falta, la busca y la pone. Con «Probar otra» cambias de una en una, o eliges una imagen tuya.\n- También encuentra versiones en vivo o acústicas del mismo artista, y archivos con el nombre al revés.\n- En Ajustes ves el avance y decides si también se usan datos móviles.\n- Widget: un mini reproductor para tu pantalla de inicio, con portada y botones, del color que elegiste.",
+  "signature": "wQJ1Z9NUw2lMEL0V9Prn86VgVRngmOBZG+bhpeDdKftq0BIiaUmKUqChSHDHh+IKXYJUuTWlXPzzJ4TtV2guOpvraN0XgmJMSldhDHDUuFzhgtoJfsQJtQuPfL9Lnw+Uq2CLlZ4h/meIMnmreqp9SQClBVR92+8uuNSBKN9/o28Faa6xzxbqqD44jr8qZNOfbunPBP3Ot7YCm8Mkm/EKvtnr1CDSnttIbP9WxWFBQsYkLz2Grd5qAmRjBajjvDLUNrFC6GQZdI0KHlzl/RQiI7mAAexWzpU45X/EiCgCiRRdBDC1iVtO6IMSAMXlkfnDIlsgkiYHXIVltRzqmG8DJLsajVm0u1WfekTUzQTlLNP24AIubV/MMlSBGC868Wz+yUS3k68FNYOxFqSLatXfDVnawnUbp/6MNWVOYL/KkTck2jMiLE4Z3+gNrB7i9Mw1P4yzInamGnhDlic0oBPkuxQve1JDW/XKwW2gyRHKex9a4ZrsWk/x0LMbCmlJt5N8"
 }
