@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.24",
-  "version_code": 45,
-  "published_at": "2026-12-31T00:48:21Z",
-  "apk_link": "https://mega.co.nz/#!ungijAhT!KQJeaEemI0_NHKeQb0m1DkiDFURy3q-ql0zdKl825vg",
-  "apk_sha256": "7ec44a8260e6ac4024935a9ee40e669082f6f07758cdc7c6ddf6796d4daf65ab",
-  "changelog": "REWIND 0.3.24\n- Portadas automáticas: REWIND busca y pone las que faltan sin que toques nada. Un fallo de conexión ya no detiene la búsqueda, y sigue aunque minimices la app.\n- «Portada» ya no carga muchas opciones: si falta, la busca y la pone. Con «Probar otra» cambias de una en una, o eliges una imagen tuya.\n- También encuentra versiones en vivo o acústicas del mismo artista, y archivos con el nombre al revés.\n- En Ajustes ves el avance y decides si también se usan datos móviles.\n- Widget: un mini reproductor para tu pantalla de inicio, con portada y botones, del color que elegiste.",
-  "signature": "wQJ1Z9NUw2lMEL0V9Prn86VgVRngmOBZG+bhpeDdKftq0BIiaUmKUqChSHDHh+IKXYJUuTWlXPzzJ4TtV2guOpvraN0XgmJMSldhDHDUuFzhgtoJfsQJtQuPfL9Lnw+Uq2CLlZ4h/meIMnmreqp9SQClBVR92+8uuNSBKN9/o28Faa6xzxbqqD44jr8qZNOfbunPBP3Ot7YCm8Mkm/EKvtnr1CDSnttIbP9WxWFBQsYkLz2Grd5qAmRjBajjvDLUNrFC6GQZdI0KHlzl/RQiI7mAAexWzpU45X/EiCgCiRRdBDC1iVtO6IMSAMXlkfnDIlsgkiYHXIVltRzqmG8DJLsajVm0u1WfekTUzQTlLNP24AIubV/MMlSBGC868Wz+yUS3k68FNYOxFqSLatXfDVnawnUbp/6MNWVOYL/KkTck2jMiLE4Z3+gNrB7i9Mw1P4yzInamGnhDlic0oBPkuxQve1JDW/XKwW2gyRHKex9a4ZrsWk/x0LMbCmlJt5N8"
+  "version_name": "0.3.25",
+  "version_code": 46,
+  "published_at": "2026-12-31T04:41:25Z",
+  "apk_link": "https://mega.co.nz/#!ujJ3lSZQ!XquBkgo9Zfhk4tavbl2srX2OnlBr5MXHKR9Kkwz5GqE",
+  "apk_sha256": "ab261de0d41a595d9f5d9eece846c409a8aa624be8809940f716bfa5ee2a699b",
+  "changelog": "REWIND 0.3.25\n- Apoyar REWIND: en «Acerca de» hay un botón para quien quiera ayudar a seguir mejorándola. Es voluntario; todas las funciones siguen siendo gratis.\n- Edición Colaborador: tres colores exclusivos (Transparente, Dorado y Azul metálico) para la app y el widget.",
+  "signature": "hvn6gd1T7bTqBFJz8A82RJx6BP3bl0RuAzJgfFD7y2M7UAHsZ8bY4g0Mxf2Tdaz8kLF70KUXGrTS6ko8WiRGke72VMtYjarxWVM6mi+yaIPyBkVT9zk07Z7OIvpDaj5lDtpVinnYJfGWmGqpFBaQxCMz1oCaVlR7s5sZ2ToU/b3KKzFSaOYUNMY1UtGX2LjB8U+sdNrrWrhojRPN/qU5BojbiRLmqKqgFZl85dTQMx5JkeL4u3lCqkCNbYai5xWOf2Qu91Cdz0y5h/r5OC8h12kFy1rW/8zLFwIpPbe93e66xO7MgoCHaloGmPVSSKM3ezosH+a5l5wP4yS6iLT0Hbio0vi77bYQl9Y96V+pVh//szoBfKoe9tShuNaYZmlhAZIDB/1E8bUXk2OcSZVS9Ierg5UVKMziHJddK81quT/0K6F1IyWOZFYkjtlCE/zV2afYY5lAMr9yFn/c3n22jdXDkP8JQr7MCB7/o2cF8U7PSGJx5AIc5dKHgq2kS9tA"
 }
