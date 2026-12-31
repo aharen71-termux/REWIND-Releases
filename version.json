@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.28",
-  "version_code": 49,
-  "published_at": "2026-12-31T05:36:26Z",
-  "apk_link": "https://mega.co.nz/#!mnRkhZCD!Db3hmSvz3jiz0PL2oRmgRhEomKoIZDsOqdBueLcRro0",
-  "apk_sha256": "8bf6c8c71d6a907e14de802a5ea7e079cc285943b31e199719dda7f1e1ac567e",
-  "changelog": "REWIND 0.3.28\n- Personas que apoyan REWIND: una ventana con sus nombres que pueden ver todos. Se abre sola cuando hay nombres nuevos, como mucho una vez por semana.\n- Mensaje de agradecimiento para quienes apoyan, al activar su código. Desde ahí se puede estrenar un color.\n- Los colores de la Edición Colaborador se ven con un candado en Apariencia; al tocarlos aparece una muestra.",
-  "signature": "CfjWbEL/n96Pni79FUQZL89XQbA2cQKha1akF7keKZiUTVPHpSrzfn2eGnzTquPr5HFwC3XcGnnZLuKV9mA/r7Xcuq4HoqMzSGJprqieQepWPDadPekzYzaz+PCdn5iAryHtQPw2op6AzNLgdGh88TP6jzaBQf5fD3v6ECA2NMVy4JwsL730JbWfbINbM2eqvfs8JXrbGTpX4ieM/puiSXqt7sGQ56yRQyUXj2epqoNyT1q+WR8xptbBRR+/PTsQ0OhyzA0UFztfMkz7+tEXi3vQT4e7eyuJLFWzcxEaWw8gOqwb85/I94qLquA/GN+211d6AGhmAhS1DoleQ1RexdQ8OhmwobcPAa8BcHboWF0ubNo2DnvPKeOqqMfzz4ion4gyDXYAho3wnsxV2/GOibXNW3mJ6ybMxlaSTuJuvIAouQ748HQTMPXugom2BGT6gEFZhKmudbifCN0RhewJBHDHJ6e46JWZxKYk28JqrJ9uEeuy+VJmGIY+AqXDtEla"
+  "version_name": "0.3.29",
+  "version_code": 50,
+  "published_at": "2026-12-31T05:52:24Z",
+  "apk_link": "https://mega.co.nz/#!PmZTATxK!Sjsaz2V-nswXfKiuXQyKW2g-CvAIcpfMb6fLAWLCXGs",
+  "apk_sha256": "16a7315738237d318d171721bc07bc2252385e510adfb6b91d8a86608fc8339f",
+  "changelog": "REWIND 0.3.29\n- Rebobinar de verdad: mantén presionado Anterior o Siguiente. La cinta toma velocidad, los carretes giran rápido y al soltar la canción sigue desde ahí.\n- Sonidos del aparato: teclas, tapa del casete, motor del disco y cinta corriendo. Se apagan en Ajustes.\n- Respaldo: guarda en un archivo tus favoritas, listas, portadas, letras, datos corregidos y ajustes. Al restaurarlo en otro teléfono reconoce tus canciones y no borra nada.",
+  "signature": "DRvtx0dwPuev9CIGy2bDGp+XqdCs0tDRuJZRxC/TgwmLbBO6lVbsX9jOduc2o+NOUv++PXcPu2muoHplbzDe4eic4ons1GCyRsqwegKoEGzLIcyyIsATAUWPGXRjQPNRkk+L1Tz5Pwcc05ijMFmVOKU63O+eu0FmQgtfmffdgRmhBdN9+p4N6+epLG5I7ujpLf37sy2odQnEW+48rI0ark+rYRv5zor3nY3uI0lL2VjU6GCVPNjqiqZcs0F4zteGG7IrT9jBGbfB+8FwHd+A4Nx2nXcWiaXfSHpFMM3uPM9t0/5VjoewWZgRV8zI3OD+s1DofzDxnnF8Vypnd0zKA0T6D4VTS3NrhfKTp6sSD4mhff1WNK15qf/WcijKVvygl1gk7lH8vms5WTbXZX1VMvtosgTRxctOXGjLDsq5plZL4psuoEHPr8sn8RWCt62hYMr9M6onqrHgpmhV/ph4Uxcbf300j+znflK7CfqTSYSOmVdUbOU0wywmDdOST7jH"
 }
