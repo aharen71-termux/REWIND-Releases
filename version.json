@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.21",
-  "version_code": 42,
-  "published_at": "2026-12-30T23:36:10Z",
-  "apk_link": "https://mega.co.nz/#!L34i3R6A!F_cHrEFQuVW3NZWNIQx9hFCaqtESSeCt-yqVVUYrexs",
-  "apk_sha256": "dd4e453799f075e443feff75c809ced0671e97958edf853c60aac39df73ca445",
-  "changelog": "REWIND 0.3.21\n- Letras: toca «Letra» en el reproductor. Avanzan con la canción y puedes tocar una línea para saltar a ella.\n- Se leen del propio archivo o se buscan en LRCLIB. También puedes buscar otra, abrir un .lrc o pegarla.\n- Romaji para japonés (con kanji) y coreano, junto a la letra original.\n- Portadas: si una canción no tiene, se busca sola. También puedes elegir una imagen tuya o una de internet.\n- Transición entre canciones: el final de una se mezcla con el inicio de la siguiente. De 3 a 12 segundos, en Ajustes.\n- Apagado automático: 15, 30, 45 o 60 minutos, o al terminar la canción.\n- Menú en cada canción: reproducir a continuación, agregar a la cola o a una lista, y cambiar portada.\n- Listas: cambiar nombre, borrar y quitar canciones. Conservan el orden en que agregaste cada una.\n- Las letras y portadas quedan guardadas para usarlas sin conexión. No se modifican tus archivos de música.\n- Se puede apagar la búsqueda en internet en Ajustes > Letras y portadas. Solo se envían título y artista.",
-  "signature": "LcivYJLVd+MNX96q7/ObNCr7LdZQ/XntMzw8xfdFkZyaAnQ+u4BxigPRWC8mTA/S8Tgxr/ZJ4MP92SqZE0kpLnbC9D8cbQPB8x8KCHRb9nPohVEculYLMgRThj/G3Wx6uIUIn7NC4Wtd7nWDOgIeVI/LupQwTfilat9aeCdKMSXK/DZTu3BK27OGI9jrdyr7L+I/oAsXfLIQUPPj7AfCjQm0YEWH3+wyabMjqFXCRE4fkotQ1DQVFw94iLcJM96UqDP97xIDgVgV9xIxu6+0A4FAM0dNITZz+Ris7j3F8zDS3RCxFqC53RqfX3twZAOnno1otJCOJclRCl4FR7nQW8qM1c0hxYmmW9hUr2WW1XuFoBW9mP/neKbVYv+3upPoY/vYZdhHTQlxcIfHGMx9wdtvt0KFmZ4ElgDawWM0FRv7SAg523bGmd4A6nBa1o+XwZffdrRlNcuSDAOqvYefwRU1+Geb78BcJ6AN/tSOSwfJtovVxeGWkVNlLjBKMeCz"
+  "version_name": "0.3.23",
+  "version_code": 44,
+  "published_at": "2026-12-31T00:16:45Z",
+  "apk_link": "https://mega.co.nz/#!um40GART!WCt3rxwZJo3j-UUk7s9IDBr5LThXEV2Xhv2h3fXTX58",
+  "apk_sha256": "92cc8d0f286dae951f1c79ffe285649c5dc6e7adb0d809734fa51f0c6ce90056",
+  "changelog": "REWIND 0.3.23\n- Volumen parejo: baja las canciones que suenan más fuerte que las demás, también durante la transición. Se apaga en Ajustes.\n- Editar datos: corrige título, artista y álbum desde el menú de la canción o desde «Portada». Tu archivo no se modifica.\n- Portadas: cada canción usa la suya. Las canciones sin álbum de una misma carpeta ya no comparten la portada de otra.\n- Notificación y pantalla de bloqueo: la portada cambia siempre con la canción. Si no tiene, aparece un disco.\n- Letra: botones «Cerrar letra» e «Inicio» siempre a la vista.\n- Letra: si la mueves con el dedo, vuelve sola a la línea que suena a los 3 segundos, o al instante con un botón.\n- Letra: avisa cuando no trae tiempos y te deja buscar otra que sí avance.\n- Transición: ya se aplica también entre canciones sin álbum de una misma carpeta.",
+  "signature": "B4ouYVUNOu3VkaRFjKbFVtLRqLzk+qAHoUsY5c5S3/rRxfCZcK8qvNg0L5dXHJjFDo1Hp4cCgUqyC2/1I/NbzJRIm3N3twHbsdKwzIiWB9bflzCN5tl8ZykktAbcKS+WYA25hfbfCeNLgqc8hAeWvWJ2XsJ8tx9Vw5WsnCmpBEtCFRJebuxZ2xIqYOAtUtAg856sOgbXP6OKsil4FXVKkQ8jw8i5pyqy5dYfNsrMlXdD2NETmPdBuuIRFAxf5ib9Xba7+/3E1XVMYQiw9P2xojGpHBfqCjb7abl8L9qGLMNKXgQdjfO9bl0QiStRkZDRzI6N5rJpaMtxj4Q0yUMFcVzqlAxsbEn0B+U0sPdbNlOtwb9XbG3BtBaQ9Ycj6j3BMoZFMC6FMFtg5/Z8673Rqh5x9KJzgmY1Ezp6Lqh6/JOVucWEkCZcFLW4FZGhx7sySF2m3K+6lvTidul2tVmABg7ABteyJtA/w7ZYW3UYeiNMl4J5bZkQyB3ZXa+10Qqy"
 }
