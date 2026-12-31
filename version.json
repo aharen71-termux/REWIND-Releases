@@ -1,10 +1,10 @@
 {
   "app_id": "com.jerry.rewind",
-  "version_name": "0.3.25",
-  "version_code": 46,
-  "published_at": "2026-12-31T04:41:25Z",
-  "apk_link": "https://mega.co.nz/#!ujJ3lSZQ!XquBkgo9Zfhk4tavbl2srX2OnlBr5MXHKR9Kkwz5GqE",
-  "apk_sha256": "ab261de0d41a595d9f5d9eece846c409a8aa624be8809940f716bfa5ee2a699b",
-  "changelog": "REWIND 0.3.25\n- Apoyar REWIND: en «Acerca de» hay un botón para quien quiera ayudar a seguir mejorándola. Es voluntario; todas las funciones siguen siendo gratis.\n- Edición Colaborador: tres colores exclusivos (Transparente, Dorado y Azul metálico) para la app y el widget.",
-  "signature": "hvn6gd1T7bTqBFJz8A82RJx6BP3bl0RuAzJgfFD7y2M7UAHsZ8bY4g0Mxf2Tdaz8kLF70KUXGrTS6ko8WiRGke72VMtYjarxWVM6mi+yaIPyBkVT9zk07Z7OIvpDaj5lDtpVinnYJfGWmGqpFBaQxCMz1oCaVlR7s5sZ2ToU/b3KKzFSaOYUNMY1UtGX2LjB8U+sdNrrWrhojRPN/qU5BojbiRLmqKqgFZl85dTQMx5JkeL4u3lCqkCNbYai5xWOf2Qu91Cdz0y5h/r5OC8h12kFy1rW/8zLFwIpPbe93e66xO7MgoCHaloGmPVSSKM3ezosH+a5l5wP4yS6iLT0Hbio0vi77bYQl9Y96V+pVh//szoBfKoe9tShuNaYZmlhAZIDB/1E8bUXk2OcSZVS9Ierg5UVKMziHJddK81quT/0K6F1IyWOZFYkjtlCE/zV2afYY5lAMr9yFn/c3n22jdXDkP8JQr7MCB7/o2cF8U7PSGJx5AIc5dKHgq2kS9tA"
+  "version_name": "0.3.26",
+  "version_code": 47,
+  "published_at": "2026-12-31T05:08:52Z",
+  "apk_link": "https://mega.co.nz/#!2v5GQKpY!CRSJN0F6DPF6T0Xi2gE5v0_pScN6WCg8IkPa8sQLi24",
+  "apk_sha256": "34a704a0116edcb4fe31b9385c318e9a79e7b920efc0b650f25a1411dc952e74",
+  "changelog": "REWIND 0.3.26\n- Nueva imagen del creador en «Acerca de», más grande.\n- Apoyar REWIND: en «Acerca de» hay un botón para quien quiera ayudar a seguir mejorándola. Es voluntario; todas las funciones siguen siendo gratis.\n- Edición Colaborador: tres colores exclusivos (Transparente, Dorado y Azul metálico) para la app y el widget.",
+  "signature": "zSxtltpuIeokBIqjH7NKNlr9kR+v7bZRvZxgkgbDGLRaF0HFfW6RV+/BXtKdyXNJSDflSE9GMBvl8CWXRtOGR4zBueV0wGlNXXbwDDbitRGqN1/decvsnI1B8VdH8g3gIsBsMVfLpfxwI7bihqM/VzUD5tufdZBpNsZht3bnTJ0ZGXACtkI9dEqx+/51O6hPGcitLlrvgXYFz31InKqE2xEktLlUjW08C3MJNx96jtCF1bGb+5i9M/ATdJjRtsWBye4H5fcwfdW22wvuwqiW8/q6UlZqqyHJlBGYRoTjx4p235nDgdmB5s9JnmZ2Xp9Omja0DeK65FGi7gbeBI78n12ywRSzfug/BseCiaejMyxH99lKyyDsyXAqNxiJBd+0mDiVn8SZAYQkt5UdW693ZR68LCwc5otqlb06x2AkB58ZaSJiA7T3SWVAw69Q5Sd4qUmtlrYO3l8dwrbMfqEW0FUcy1py7YvkMstTapDsawq6osoSHd+RXCOuV2gZ8qiQ"
 }
